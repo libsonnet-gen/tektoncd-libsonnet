@@ -1,0 +1,10 @@
+{
+  "description": "tektoncd jsonnet library",
+  "groups": "tekton.dev",
+  "discover": {
+    "type": "github",
+    "repo": "https://github.com/tektoncd/pipeline",
+    "crdPath": "config/300-crds",
+    "versionLimit": 4
+  }
+}
